@@ -25,9 +25,11 @@ rustc-ice-*.txt
 
 # Local agent artifacts and private machine state
 /.local/
+/.workbuddy/
 .env
 .env.*
 !.env.example
 *.log
 Thumbs.db
 Desktop.ini
+*.lnk
